@@ -1,0 +1,18 @@
+package com.noms.enums;
+
+public enum SensorType {
+    TEMPERATURE,
+    HUMIDITY,
+    PRESSURE,
+    WIND_SPEED,
+    WIND_DIRECTION,
+    WATER_LEVEL,
+    CURRENT_SPEED,
+    CURRENT_DIRECTION,
+    WAVE_HEIGHT,
+    VISIBILITY,
+    MOTION,
+    PROXIMITY,
+    FUEL_LEVEL,
+    BATTERY_LEVEL
+}
